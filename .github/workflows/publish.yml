@@ -48,7 +48,20 @@ jobs:
           git add site/data/current.json site/data/history.json site/data/jobs.csv
           if ! git diff --cached --quiet; then
             git commit -m "data: refresh public hiring snapshot"
-            git push
+            # The branch can advance while this scheduled/manual run is collecting.
+            # Rebase the generated snapshot commit onto the latest main and retry
+            # pushes so a concurrent branch update does not prevent Pages deploy.
+            for attempt in 1 2 3; do
+              echo "Syncing refreshed snapshot to main (attempt ${attempt}/3)."
+              git fetch origin main
+              git rebase origin/main
+              if git push origin HEAD:main; then
+                exit 0
+              fi
+              sleep $((attempt * 2))
+            done
+            echo "::error::Could not push refreshed snapshots after three attempts."
+            exit 1
           else
             echo "No data changes to commit."
           fi

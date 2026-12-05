@@ -1,0 +1,13 @@
+[
+  {"ats": "greenhouse", "token": "aidashinc", "company": "AiDASH", "board_url": "https://job-boards.greenhouse.io/aidashinc"},
+  {"ats": "greenhouse", "token": "anaplan", "company": "Anaplan", "board_url": "https://job-boards.greenhouse.io/anaplan"},
+  {"ats": "greenhouse", "token": "tegnaindia", "company": "TEGNA India", "board_url": "https://job-boards.greenhouse.io/tegnaindia"},
+  {"ats": "greenhouse", "token": "capco", "company": "Capco", "board_url": "https://boards.greenhouse.io/capco"},
+  {"ats": "greenhouse", "token": "purestorage", "company": "Pure Storage", "board_url": "https://boards.greenhouse.io/purestorage"},
+  {"ats": "greenhouse", "token": "alphasenseindia", "company": "AlphaSense India", "board_url": "https://boards.greenhouse.io/alphasenseindia"},
+  {"ats": "greenhouse", "token": "precisionaq", "company": "Precision AQ", "board_url": "https://boards.greenhouse.io/precisionaq"},
+  {"ats": "lever", "token": "gohighlevel", "company": "HighLevel", "board_url": "https://jobs.lever.co/gohighlevel"},
+  {"ats": "lever", "token": "fampay", "company": "Fam", "board_url": "https://jobs.lever.co/fampay"},
+  {"ats": "ashby", "token": "certifyos", "company": "CertifyOS", "board_url": "https://jobs.ashbyhq.com/certifyos"},
+  {"ats": "ashby", "token": "niural", "company": "Niural", "board_url": "https://jobs.ashbyhq.com/niural"}
+]

@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: india-data-hiring-pulse
+    runtime: static
+    buildCommand: echo "Static files are committed under site/"
+    staticPublishPath: ./site

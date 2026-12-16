@@ -820,35 +820,31 @@
   },
   {
     "date": "2026-12-16",
-    "active_jobs": 26,
-    "new_observed": 0,
+    "active_jobs": 25,
+    "new_observed": 1,
     "healthy_sources": 11,
     "total_sources": 11,
     "role_counts": {
-      "Business & Operations": 8,
+      "Business & Operations": 9,
       "Data & BI": 11,
       "Growth & Insights": 2,
-      "Product & Growth": 5
+      "Product & Growth": 3
     },
     "top_skills": [
       {
         "skill": "Dashboards & reporting",
-        "jobs": 21
+        "jobs": 20
       },
       {
         "skill": "SQL",
-        "jobs": 16
+        "jobs": 15
       },
       {
         "skill": "Communication",
-        "jobs": 14
+        "jobs": 12
       },
       {
         "skill": "Python",
-        "jobs": 13
-      },
-      {
-        "skill": "Excel",
         "jobs": 12
       },
       {
@@ -856,11 +852,11 @@
         "jobs": 11
       },
       {
-        "skill": "Looker",
+        "skill": "Excel",
         "jobs": 10
       },
       {
-        "skill": "Power BI",
+        "skill": "Looker",
         "jobs": 9
       },
       {
@@ -868,25 +864,29 @@
         "jobs": 8
       },
       {
-        "skill": "Tableau",
+        "skill": "Power BI",
         "jobs": 8
       },
       {
-        "skill": "Statistics",
+        "skill": "Tableau",
         "jobs": 7
       },
       {
-        "skill": "A/B testing",
+        "skill": "Statistics",
         "jobs": 6
+      },
+      {
+        "skill": "A/B testing",
+        "jobs": 4
       }
     ],
     "locations": {
-      "Gurugram": 2,
+      "Gurugram": 3,
       "Bengaluru": 2,
       "Delhi": 1,
       "Pune": 1,
       "Remote - India": 2,
-      "India": 13,
+      "India": 11,
       "India - Bengaluru": 1,
       "Remote": 1,
       "Bangalore": 2,

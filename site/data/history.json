@@ -892,5 +892,80 @@
       "Bangalore": 2,
       "Chennai": 1
     }
+  },
+  {
+    "date": "2026-12-17",
+    "active_jobs": 25,
+    "new_observed": 0,
+    "healthy_sources": 11,
+    "total_sources": 11,
+    "role_counts": {
+      "Business & Operations": 9,
+      "Data & BI": 11,
+      "Growth & Insights": 2,
+      "Product & Growth": 3
+    },
+    "top_skills": [
+      {
+        "skill": "Dashboards & reporting",
+        "jobs": 20
+      },
+      {
+        "skill": "SQL",
+        "jobs": 15
+      },
+      {
+        "skill": "Communication",
+        "jobs": 12
+      },
+      {
+        "skill": "Python",
+        "jobs": 12
+      },
+      {
+        "skill": "Data quality",
+        "jobs": 11
+      },
+      {
+        "skill": "Excel",
+        "jobs": 10
+      },
+      {
+        "skill": "Looker",
+        "jobs": 9
+      },
+      {
+        "skill": "Cloud warehouse",
+        "jobs": 8
+      },
+      {
+        "skill": "Power BI",
+        "jobs": 8
+      },
+      {
+        "skill": "Tableau",
+        "jobs": 7
+      },
+      {
+        "skill": "Statistics",
+        "jobs": 6
+      },
+      {
+        "skill": "A/B testing",
+        "jobs": 4
+      }
+    ],
+    "locations": {
+      "Gurugram": 3,
+      "Bengaluru": 2,
+      "Delhi": 1,
+      "Pune": 1,
+      "Remote - India": 2,
+      "India": 11,
+      "India - Bengaluru": 1,
+      "Remote": 1,
+      "Bangalore": 2,
+      "Chennai": 1
+    }
   }
 ]

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "collected_at": "2026-12-20T10:50:38Z",
+  "collected_at": "2026-12-21T12:58:53Z",
   "sample_scope": "Curated public employer boards; not a census of Indian hiring.",
   "jobs": [
     {
@@ -13,7 +13,7 @@
       "department": null,
       "team": null,
       "published_at": "2026-09-04T05:27:15Z",
-      "observed_at": "2026-12-20T10:50:38Z",
+      "observed_at": "2026-12-21T12:58:53Z",
       "skills": [
         "SQL",
         "Python",
@@ -36,7 +36,7 @@
       "department": null,
       "team": null,
       "published_at": "2026-10-06T12:18:23Z",
-      "observed_at": "2026-12-20T10:50:38Z",
+      "observed_at": "2026-12-21T12:58:53Z",
       "skills": [
         "SQL",
         "Python",
@@ -65,7 +65,7 @@
       "department": null,
       "team": null,
       "published_at": "2026-10-06T12:18:17Z",
-      "observed_at": "2026-12-20T10:50:38Z",
+      "observed_at": "2026-12-21T12:58:53Z",
       "skills": [
         "SQL",
         "Python",
@@ -94,7 +94,7 @@
       "department": null,
       "team": null,
       "published_at": "2026-10-06T12:18:06Z",
-      "observed_at": "2026-12-20T10:50:38Z",
+      "observed_at": "2026-12-21T12:58:53Z",
       "skills": [
         "SQL",
         "Python",
@@ -123,7 +123,7 @@
       "department": null,
       "team": null,
       "published_at": "2026-09-17T05:55:05Z",
-      "observed_at": "2026-12-20T10:50:38Z",
+      "observed_at": "2026-12-21T12:58:53Z",
       "skills": [
         "SQL",
         "Dashboards & reporting",
@@ -146,7 +146,7 @@
       "department": null,
       "team": null,
       "published_at": "2026-07-13T11:03:36Z",
-      "observed_at": "2026-12-20T10:50:38Z",
+      "observed_at": "2026-12-21T12:58:53Z",
       "skills": [
         "Python",
         "Power BI",
@@ -171,7 +171,7 @@
       "department": null,
       "team": null,
       "published_at": "2026-11-12T11:28:17Z",
-      "observed_at": "2026-12-20T10:50:38Z",
+      "observed_at": "2026-12-21T12:58:53Z",
       "skills": [
         "Dashboards & reporting"
       ],
@@ -191,7 +191,7 @@
       "department": null,
       "team": null,
       "published_at": "2026-12-01T09:17:26Z",
-      "observed_at": "2026-12-20T10:50:38Z",
+      "observed_at": "2026-12-21T12:58:53Z",
       "skills": [
         "Excel",
         "Dashboards & reporting",
@@ -213,7 +213,7 @@
       "department": null,
       "team": null,
       "published_at": "2026-04-21T13:54:11Z",
-      "observed_at": "2026-12-20T10:50:38Z",
+      "observed_at": "2026-12-21T12:58:53Z",
       "skills": [
         "Dashboards & reporting",
         "Data quality"
@@ -234,7 +234,7 @@
       "department": null,
       "team": null,
       "published_at": "2026-12-10T06:22:39Z",
-      "observed_at": "2026-12-20T10:50:38Z",
+      "observed_at": "2026-12-21T12:58:53Z",
       "skills": [
         "Dashboards & reporting"
       ],
@@ -254,7 +254,7 @@
       "department": null,
       "team": null,
       "published_at": "2026-10-16T11:41:08Z",
-      "observed_at": "2026-12-20T10:50:38Z",
+      "observed_at": "2026-12-21T12:58:53Z",
       "skills": [
         "SQL",
         "Statistics",
@@ -278,7 +278,7 @@
       "department": null,
       "team": null,
       "published_at": "2026-11-17T13:57:32Z",
-      "observed_at": "2026-12-20T10:50:38Z",
+      "observed_at": "2026-12-21T12:58:53Z",
       "skills": [
         "Excel",
         "Dashboards & reporting",
@@ -300,7 +300,7 @@
       "department": null,
       "team": null,
       "published_at": "2026-11-23T09:49:28Z",
-      "observed_at": "2026-12-20T10:50:38Z",
+      "observed_at": "2026-12-21T12:58:53Z",
       "skills": [
         "Excel",
         "Power BI",
@@ -322,7 +322,7 @@
       "department": null,
       "team": null,
       "published_at": "2025-08-14T04:30:34Z",
-      "observed_at": "2026-12-20T10:50:38Z",
+      "observed_at": "2026-12-21T12:58:53Z",
       "skills": [
         "SQL",
         "Python",
@@ -345,7 +345,7 @@
       "department": null,
       "team": null,
       "published_at": "2026-12-03T09:36:49Z",
-      "observed_at": "2026-12-20T10:50:38Z",
+      "observed_at": "2026-12-21T12:58:53Z",
       "skills": [
         "SQL",
         "Python",
@@ -371,7 +371,7 @@
       "department": null,
       "team": "Product",
       "published_at": "2026-11-06T11:34:31.006000Z",
-      "observed_at": "2026-12-20T10:50:38Z",
+      "observed_at": "2026-12-21T12:58:53Z",
       "skills": [
         "SQL",
         "Python",
@@ -400,7 +400,7 @@
       "department": "Data",
       "team": "Analytics & Data Science",
       "published_at": "2026-09-26T03:51:23.131000Z",
-      "observed_at": "2026-12-20T10:50:38Z",
+      "observed_at": "2026-12-21T12:58:53Z",
       "skills": [
         "SQL",
         "Python",
@@ -427,7 +427,7 @@
       "department": "Product",
       "team": "Product Management",
       "published_at": "2026-11-26T07:55:54.363000Z",
-      "observed_at": "2026-12-20T10:50:38Z",
+      "observed_at": "2026-12-21T12:58:53Z",
       "skills": [
         "SQL",
         "Python",
@@ -452,7 +452,7 @@
       "department": "Revenue Operations",
       "team": "Revenue Operations",
       "published_at": "2026-12-02T14:41:01.982000Z",
-      "observed_at": "2026-12-20T10:50:38Z",
+      "observed_at": "2026-12-21T12:58:53Z",
       "skills": [
         "SQL",
         "Dashboards & reporting",
@@ -475,7 +475,7 @@
       "department": "Product",
       "team": "Product Management",
       "published_at": "2026-11-27T05:58:37.806000Z",
-      "observed_at": "2026-12-20T10:50:38Z",
+      "observed_at": "2026-12-21T12:58:53Z",
       "skills": [
         "SQL",
         "Python",
@@ -504,7 +504,7 @@
       "department": "Implementation",
       "team": "Implementation",
       "published_at": "2026-10-29T17:21:55.649000Z",
-      "observed_at": "2026-12-20T10:50:38Z",
+      "observed_at": "2026-12-21T12:58:53Z",
       "skills": [
         "Excel"
       ],
@@ -524,7 +524,7 @@
       "department": null,
       "team": null,
       "published_at": "2026-09-28T13:41:00Z",
-      "observed_at": "2026-12-20T10:50:38Z",
+      "observed_at": "2026-12-21T12:58:53Z",
       "skills": [
         "SQL",
         "Python",
@@ -551,7 +551,7 @@
       "department": null,
       "team": null,
       "published_at": "2026-09-25T12:19:37Z",
-      "observed_at": "2026-12-20T10:50:38Z",
+      "observed_at": "2026-12-21T12:58:53Z",
       "skills": [
         "SQL",
         "Data quality",
@@ -574,7 +574,7 @@
       "department": null,
       "team": null,
       "published_at": "2026-11-26T06:22:13Z",
-      "observed_at": "2026-12-20T10:50:38Z",
+      "observed_at": "2026-12-21T12:58:53Z",
       "skills": [
         "Data quality"
       ],
@@ -594,7 +594,7 @@
       "department": null,
       "team": null,
       "published_at": "2026-08-13T08:33:20Z",
-      "observed_at": "2026-12-20T10:50:38Z",
+      "observed_at": "2026-12-21T12:58:53Z",
       "skills": [
         "SQL",
         "Power BI",
@@ -622,7 +622,7 @@
       "company": "AiDASH",
       "board_url": "https://job-boards.greenhouse.io/aidashinc",
       "status": "ok",
-      "last_success": "2026-12-20T10:50:38Z",
+      "last_success": "2026-12-21T12:58:53Z",
       "raw_postings": 19,
       "matching_postings": 1,
       "error": null
@@ -633,8 +633,8 @@
       "company": "Anaplan",
       "board_url": "https://job-boards.greenhouse.io/anaplan",
       "status": "ok",
-      "last_success": "2026-12-20T10:50:38Z",
-      "raw_postings": 124,
+      "last_success": "2026-12-21T12:58:53Z",
+      "raw_postings": 123,
       "matching_postings": 3,
       "error": null
     },
@@ -644,7 +644,7 @@
       "company": "TEGNA India",
       "board_url": "https://job-boards.greenhouse.io/tegnaindia",
       "status": "ok",
-      "last_success": "2026-12-20T10:50:38Z",
+      "last_success": "2026-12-21T12:58:53Z",
       "raw_postings": 5,
       "matching_postings": 1,
       "error": null
@@ -655,8 +655,8 @@
       "company": "Capco",
       "board_url": "https://boards.greenhouse.io/capco",
       "status": "ok",
-      "last_success": "2026-12-20T10:50:38Z",
-      "raw_postings": 660,
+      "last_success": "2026-12-21T12:58:53Z",
+      "raw_postings": 657,
       "matching_postings": 6,
       "error": null
     },
@@ -666,8 +666,8 @@
       "company": "Pure Storage",
       "board_url": "https://boards.greenhouse.io/purestorage",
       "status": "ok",
-      "last_success": "2026-12-20T10:50:38Z",
-      "raw_postings": 468,
+      "last_success": "2026-12-21T12:58:53Z",
+      "raw_postings": 469,
       "matching_postings": 2,
       "error": null
     },
@@ -677,7 +677,7 @@
       "company": "AlphaSense India",
       "board_url": "https://boards.greenhouse.io/alphasenseindia",
       "status": "ok",
-      "last_success": "2026-12-20T10:50:38Z",
+      "last_success": "2026-12-21T12:58:53Z",
       "raw_postings": 31,
       "matching_postings": 5,
       "error": null
@@ -688,7 +688,7 @@
       "company": "Precision AQ",
       "board_url": "https://boards.greenhouse.io/precisionaq",
       "status": "ok",
-      "last_success": "2026-12-20T10:50:38Z",
+      "last_success": "2026-12-21T12:58:53Z",
       "raw_postings": 42,
       "matching_postings": 1,
       "error": null
@@ -699,7 +699,7 @@
       "company": "HighLevel",
       "board_url": "https://jobs.lever.co/gohighlevel",
       "status": "ok",
-      "last_success": "2026-12-20T10:50:38Z",
+      "last_success": "2026-12-21T12:58:53Z",
       "raw_postings": 79,
       "matching_postings": 4,
       "error": null
@@ -710,7 +710,7 @@
       "company": "Fam",
       "board_url": "https://jobs.lever.co/fampay",
       "status": "ok",
-      "last_success": "2026-12-20T10:50:38Z",
+      "last_success": "2026-12-21T12:58:53Z",
       "raw_postings": 9,
       "matching_postings": 1,
       "error": null
@@ -721,7 +721,7 @@
       "company": "CertifyOS",
       "board_url": "https://jobs.ashbyhq.com/certifyos",
       "status": "ok",
-      "last_success": "2026-12-20T10:50:38Z",
+      "last_success": "2026-12-21T12:58:53Z",
       "raw_postings": 20,
       "matching_postings": 0,
       "error": null
@@ -732,7 +732,7 @@
       "company": "Niural",
       "board_url": "https://jobs.ashbyhq.com/niural",
       "status": "ok",
-      "last_success": "2026-12-20T10:50:38Z",
+      "last_success": "2026-12-21T12:58:53Z",
       "raw_postings": 33,
       "matching_postings": 1,
       "error": null
